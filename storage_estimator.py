@@ -22,3 +22,5 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 print("Total storage with backup copies (MB):", total_backup_mb)
 print("Total storage with backup copies (GB):", total_backup_gb)
+transfer_hours = transfer_seconds / 3600
+print("Ideal transfer time (hours):", round(transfer_hours, 2))
